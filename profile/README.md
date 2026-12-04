@@ -9,6 +9,18 @@ project's Releases page and copy it to the calculator in USB Flash mode.
 
 The C47 RPN calculator, in its R47 form: 34-digit decimal maths, exact big integers, complex numbers, programs, equations and graphs, with the R47's own fonts.
 
+### [TinyLM](https://github.com/fxprgm/tinylm-cg)
+
+<img src="https://raw.githubusercontent.com/fxprgm/tinylm-cg/main/docs/story.png" width="396" alt="TinyLM on the fx-CG50 writing a children's story">
+
+A language model on the calculator: type the start of a story and Karpathy's 260,000-parameter stories260K writes the rest, about 18 tokens a second.
+
+### [HP PPL](https://github.com/fxprgm/ppl-cg50)
+
+<img src="https://raw.githubusercontent.com/fxprgm/ppl-cg50/main/docs/images/rainbow.png" width="396" alt="An HP PPL program drawing rays and circles on the fx-CG50">
+
+Run HP Prime programs (.hpprgm, .ppl) on the CG50.
+
 ### [FlashDump](https://github.com/fxprgm/flashdump-cg)
 
 <img src="https://raw.githubusercontent.com/fxprgm/.github/main/profile/flashdump.png" width="396" alt="FlashDump on the fx-CG50">
@@ -26,12 +38,6 @@ A fast function grapher: six colour curves, pan and zoom.
 <img src="https://raw.githubusercontent.com/fxprgm/codeview-cg50/main/docs/images/basic.png" width="396" alt="CodeView showing a Casio BASIC program">
 
 Read your Casio BASIC programs and Python scripts with colours, indentation and six font sizes.
-
-### [HP PPL](https://github.com/fxprgm/ppl-cg50)
-
-<img src="https://raw.githubusercontent.com/fxprgm/ppl-cg50/main/docs/images/rainbow.png" width="396" alt="An HP PPL program drawing rays and circles on the fx-CG50">
-
-Run HP Prime programs (.hpprgm, .ppl) on the CG50.
 
 ### [TI68k](https://github.com/fxprgm/ti68k-cg50)
 
