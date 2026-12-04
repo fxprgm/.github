@@ -13,7 +13,7 @@ The C47 RPN calculator, in its R47 form: 34-digit decimal maths, exact big integ
 
 <img src="https://raw.githubusercontent.com/fxprgm/tinylm-cg/main/docs/story.png" width="396" alt="TinyLM on the fx-CG50 writing a children's story">
 
-A language model on the calculator: type the start of a story and Karpathy's 260,000-parameter stories260K writes the rest, about 18 tokens a second.
+A language model on the CG50: type the start of a story and Karpathy's 260,000-parameter stories260K writes the rest, about 16 tokens a second.
 
 ### [HP PPL](https://github.com/fxprgm/ppl-cg50)
 
